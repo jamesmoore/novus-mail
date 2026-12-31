@@ -4,7 +4,7 @@
   "main": "main.js",
   "scripts": {
     "dev": "tsx watch main.ts",
-    "build": "tsc",
+    "build": "node node_modules/typescript-7/bin/tsc",
     "lint": "eslint .",
     "test": "npm run build && node --test dist/tests/*.test.js",
     "api-key": "tsx api-key-cli.ts"
@@ -57,6 +57,7 @@
     "globals": "^17.12.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.71.0"
+    "typescript-7": "npm:typescript@7.0.2",
+    "typescript-eslint": "^8.76.0"
   }
 }
